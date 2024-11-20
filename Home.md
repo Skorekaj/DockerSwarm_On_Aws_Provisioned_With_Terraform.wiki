@@ -19,5 +19,5 @@ In this project i am provisioning 5 EC2 aws instances using Terraform to provisi
 1. run the **nodeJoinSwarm.sh** bash script to join the 2 Nodes to the Docker swarm, this will automatically proceed to the **MasterJoinSwarm.sh** bash script that will join the 2 masters nodes to the swarm, setup the nginx service, scale it to 3 nodes and drain all the master nodes of any services.<br>
 1. If/when the resources needs to be decommissioned from AWS, everything can be removed by running the **down.sh** bash script.<br>
 
-### Details:
+### Visualizer:
 ![Migration](https://github.com/Skorekaj/DockerSwarm_On_Aws_Provisioned_With_Terraform/blob/main/visualiser.JPG?raw=true)

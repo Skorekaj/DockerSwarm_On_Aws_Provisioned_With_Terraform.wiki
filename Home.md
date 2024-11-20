@@ -6,12 +6,12 @@
 In this project i am provisioning 5 EC2 aws instances using Terraform to provision/de-provision the cloud resources and a combination of BASH and Python to automate the process.<br>
 
 ### Technologies used:
-Docker
-AWS
-Linux
-BASH
-Python
-Terraform
+* Docker
+* AWS
+* Linux
+* BASH
+* Python
+* Terraform
 
 ### How it works:
 run the **up.sh** bash script to kick off the provisioning and installation of software on resources in AWS using terraform and setup the swarm on master1.

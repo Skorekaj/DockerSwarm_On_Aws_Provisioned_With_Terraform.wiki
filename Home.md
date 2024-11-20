@@ -1,6 +1,6 @@
 ## Welcome Docker Swarm provisioning on AWS wiki!
 
-![Migration](https://github.com/Skorekaj/Migration_OnPrem_Ci-Cd_Pipeline_Project_to_AWS/blob/main/Screenshot%202024-07-02%20at%2009.00.06.png?raw=true)
+![Migration](https://github.com/Skorekaj/DockerSwarm_On_Aws_Provisioned_With_Terraform/blob/main/awsdockerswarm.JPG?raw=true)
 
 ### Description:
 In this project i am provisioning 5 EC2 aws instances using Terraform to provision/de-provision the cloud resources and a combination of BASH and Python to automate the process.<br>
@@ -20,3 +20,4 @@ In this project i am provisioning 5 EC2 aws instances using Terraform to provisi
 1. If/when the resources needs to be decommissioned from AWS, everything can be removed by running the **down.sh** bash script.<br>
 
 ### Details:
+![Migration](https://github.com/Skorekaj/DockerSwarm_On_Aws_Provisioned_With_Terraform/blob/main/visualiser.JPG?raw=true)

@@ -3,7 +3,7 @@
 ![Migration](https://github.com/Skorekaj/DockerSwarm_On_Aws_Provisioned_With_Terraform/blob/main/awsdockerswarm.JPG?raw=true)
 
 ### Description:
-In this project i am provisioning 5 EC2 aws instances using Terraform to provision/de-provision the cloud resources and a combination of BASH and Python to automate the process.<br>
+In this project i am creating 5 EC2 AWS instances using Terraform to provision/de-provision the cloud resources using a combination of BASH and Python to automate the process of creating a docker swarm with an nginx services scaled across 2 EC2's which will make it resilient to failure and automatically rebalance services if a node or master goes down .<br>
 
 ### Technologies used:
 * Docker

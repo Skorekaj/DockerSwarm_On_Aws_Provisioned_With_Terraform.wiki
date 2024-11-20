@@ -3,11 +3,18 @@
 ![Migration](https://github.com/Skorekaj/Migration_OnPrem_Ci-Cd_Pipeline_Project_to_AWS/blob/main/Screenshot%202024-07-02%20at%2009.00.06.png?raw=true)
 
 ### Description:
-In this project i am provisioning 5 EC2 aws instances using Terraform to provision/de-provision the cloud resources and a combination of BASH and Python to automate the process<br>
+In this project i am provisioning 5 EC2 aws instances using Terraform to provision/de-provision the cloud resources and a combination of BASH and Python to automate the process.<br>
 
 ### Technologies used:
-
+Docker
+AWS
+Linux
+BASH
+Python
+Terraform
 
 ### How it works:
+run the **up.sh** bash script to kick off the provisioning and installation of software on resources in AWS using terraform and setup the swarm on master1.
+run the **nodeJoinSwarm.sh** bash script to join the 2 Nodes to the Docker swarm, this will automatically proceed to the **MasterJoinSwarm.sh** bash script that will join the 2 masters nodes to the swarm, setup the nginx service, scale it to 3 nodes and drain all the master nodes of any services.
 
 ### Details:
